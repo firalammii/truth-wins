@@ -127,4 +127,24 @@
   html {
     @apply font-sans;
   }
+
+  h1 {
+    @apply capitalize text-3xl font-bold mb-4 
+  }
+  h2 {
+    @apply text-xl font-bold capitalize mb-2 
+  }
+  h3 {
+    @apply font-bold capitalize mb-1
+  }
+}
+
+@utility tab {
+  @apply pl-2
+}
+@utility dt {
+  @apply italic font-bold capitalize
+}
+@utility supports {
+  @apply  pl-2 italic
 }
